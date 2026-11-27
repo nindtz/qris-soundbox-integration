@@ -9,7 +9,7 @@ announced by a **QRIS Soundbox**, and their dynamic QRIS codes shown on it for b
 from the POS. Audience: developers at payment gateways and POS vendors. Reference gateway:
 **Midtrans** (Core API, QRIS, sandbox).
 
-- Product site: https://nindtz.github.io/qris-soundbox/
+- Product site: https://qris-soundbox.com/
 - `docs/protocol.md` is the source of truth. Read it before touching anything else.
 
 ## Layout
