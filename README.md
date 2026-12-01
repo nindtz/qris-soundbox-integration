@@ -32,6 +32,7 @@ flowchart LR
 | [docs/midtrans-integration.md](docs/midtrans-integration.md) | Step-by-step integration with the Midtrans Core API (QRIS) |
 | [examples/midtrans-simulator](examples/midtrans-simulator) | A working gateway against the Midtrans sandbox, one Python file |
 | [examples/signing](examples/signing) | Message signing and Midtrans notification checks in Python, Node.js, PHP, Go and Kotlin |
+| [Releases](https://github.com/nindtz/qris-soundbox-integration/releases) | `PosTest.apk`: a demo POS that sends a bill to the soundbox with one tap |
 
 ## In short
 
@@ -80,5 +81,6 @@ flowchart LR
 - **Android:** use the link above. See [docs/pos-android.md](docs/pos-android.md).
 - **iPhone and iPad:** not supported through the link. Print the bill to the box as a Bluetooth (BLE) receipt printer; it finds the TOTAL and shows the QR the same way.
 - **Payment gateway merchants:** the same link works, and the gateway makes the QR (your `ref` becomes the order reference).
+- **See it work:** download `PosTest.apk` from the [Releases page](https://github.com/nindtz/qris-soundbox-integration/releases), a small POS demo that sends a bill to your soundbox with one tap.
 
 POS requirements: Android 8.0+, SoundboxBridge 1.1.3+, box firmware **1.3.1** or newer.
