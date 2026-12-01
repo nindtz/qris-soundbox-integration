@@ -35,6 +35,7 @@ Before writing any code, see it working with the **POS Test** app: a pretend POS
 1. Download `PosTest.apk` from the [Releases page](https://github.com/nindtz/qris-soundbox-integration/releases) and install it on the same Android device as QRIS Soundbox (Android may ask you to allow installing from this source).
 2. Make sure QRIS Soundbox has a soundbox chosen and the box runs firmware 1.3.1 or later.
 3. Open POS Test and tap **QRIS Rp…**. The QR appears on the soundbox, and POS Test shows the result (`sent`, or `error` with a reason).
+4. The source is in [examples/PosTest](../examples/PosTest) if you want to see how it calls the link.
 
 **New bill** makes a different bill, and the switch **Open as a plain link** sends the same link the way a web POS would, without naming the app.
 
