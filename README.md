@@ -7,7 +7,7 @@ Documentation and examples for connecting to a **QRIS Soundbox**:
 
 The box is driven by **SoundboxBridge**, an Android and iOS app on the outlet's phone.
 
-# QRIS Soundbox: payment gateway integration
+## Payment gateway integration,
 
 Documentation and examples for payment gateways that want their merchants' payments announced
 by a **QRIS Soundbox**, and their dynamic QRIS codes shown on it for bills printed from the POS.
@@ -62,3 +62,23 @@ examples/
     python/ node/ php/ go/ kotlin/
     test-vectors.json
 ```
+
+## POS integration
+
+A POS app on the **same Android device** as SoundboxBridge opens one link with the bill total, and the box shows the QR:
+
+```
+https://qris-soundbox.com/pos/pay?amount=38000&ref=INV-0012
+```
+
+```mermaid
+flowchart LR
+    POS["POS app"] -- "link: amount + ref" --> App[SoundboxBridge]
+    App -- Bluetooth --> Box
+```
+
+- **Android:** use the link above. See [docs/pos-android.md](docs/pos-android.md).
+- **iPhone and iPad:** not supported through the link. Print the bill to the box as a Bluetooth (BLE) receipt printer; it finds the TOTAL and shows the QR the same way.
+- **Payment gateway merchants:** the same link works, and the gateway makes the QR (your `ref` becomes the order reference).
+
+POS requirements: Android 8.0+, SoundboxBridge 1.1.3+, box firmware **1.3.1** or newer.
