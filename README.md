@@ -1,3 +1,12 @@
+# QRIS Soundbox: integration guides
+
+Documentation and examples for connecting to a **QRIS Soundbox**:
+
+- **Payment gateways** that want their merchants' payments announced on the box, and their dynamic QRIS codes shown on it for bills printed from the POS.
+- **POS apps** that want to show a QRIS payment for a bill on the box without printer setup.
+
+The box is driven by **SoundboxBridge**, an Android and iOS app on the outlet's phone.
+
 # QRIS Soundbox: payment gateway integration
 
 Documentation and examples for payment gateways that want their merchants' payments announced
