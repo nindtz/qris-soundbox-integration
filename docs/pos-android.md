@@ -28,6 +28,16 @@ You don't need to know which one the merchant uses; the link is the same.
 
 **iPhone and iPad:** not supported through this link. On iOS, print the bill to the soundbox as a Bluetooth (BLE) printer instead.
 
+## Try it first
+
+Before writing any code, see it working with the **POS Test** app: a pretend POS with one bill and one QRIS button, which uses exactly the link and result described below.
+
+1. Download `PosTest.apk` from the [Releases page](https://github.com/nindtz/qris-soundbox-integration/releases) and install it on the same Android device as QRIS Soundbox (Android may ask you to allow installing from this source).
+2. Make sure QRIS Soundbox has a soundbox chosen and the box runs firmware 1.3.1 or later.
+3. Open POS Test and tap **QRIS Rp…**. The QR appears on the soundbox, and POS Test shows the result (`sent`, or `error` with a reason).
+
+**New bill** makes a different bill, and the switch **Open as a plain link** sends the same link the way a web POS would, without naming the app.
+
 ## The link
 
 ```
@@ -158,7 +168,7 @@ If your POS needs paid status automatically, the merchant needs a payment gatewa
    adb shell am start -a android.intent.action.VIEW -d "https://qris-soundbox.com/pos/pay?amount=20000&ref=TEST-1"
    ```
    The soundbox should show a QR for Rp20.000.
-3. Then try it from your own POS button.
+3. Or use the **POS Test** app from the [Releases page](https://github.com/nindtz/qris-soundbox-integration/releases) to try it with a button, then from your own POS.
 
 ## Troubleshooting
 
@@ -169,3 +179,4 @@ If your POS needs paid status automatically, the merchant needs a payment gatewa
 | `error` / `box_firmware` | Update the soundbox firmware to 1.3.1 or later |
 | `error` / `bad_link` | Send `amount` as whole rupiah digits only: no dots, commas or decimals |
 | No result arrives | Use `registerForActivityResult(...)` and `launch(...)`, not `startActivity(...)` |
+| Not sure whether the problem is your app or the setup | Try the same bill in **POS Test** (see [Try it first](#try-it-first)). If it works there, check how your app sends the link and reads the result. |
