@@ -32,6 +32,7 @@ flowchart LR
 | [docs/midtrans-integration.md](docs/midtrans-integration.md) | Step-by-step integration with the Midtrans Core API (QRIS) |
 | [examples/midtrans-simulator](examples/midtrans-simulator) | A working gateway against the Midtrans sandbox, one Python file |
 | [examples/signing](examples/signing) | Message signing and Midtrans notification checks in Python, Node.js, PHP, Go and Kotlin |
+| [examples/PosTest](examples/PosTest) | The source of the POS Test app: a small Android POS that sends a bill with the pos/pay link |
 | [Releases](https://github.com/nindtz/qris-soundbox-integration/releases) | `PosTest.apk`: a demo POS that sends a bill to the soundbox with one tap |
 
 ## In short
