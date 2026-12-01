@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Android 11+: lets this app see whether QRIS Soundbox is installed -->
+    <queries>
+        <package android:name="id.nindita.qrissbbridge" />
+    </queries>
+
+    <application
+        android:label="POS Test"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:theme="@style/Theme.PosTest">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
